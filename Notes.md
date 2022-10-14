@@ -4,3 +4,8 @@
 * Hicimos el bosquejo de la homepage.
 
 
+14/10/2022 - Reunion definir actividades de cada uno.
+* Division de tareas
+* Consultas de dudas
+
+
