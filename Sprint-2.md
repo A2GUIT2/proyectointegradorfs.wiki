@@ -1,4 +1,4 @@
-Reunion para dividir asignaciones de tareas.
+Reunion para dividir asignaciones de tareas (1/11/2022)
 
 *Se indica completar sprint 0 y 1
 *Se asgina tareas sprint 2
