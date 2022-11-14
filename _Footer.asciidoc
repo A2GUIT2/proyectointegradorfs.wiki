@@ -1,4 +1,0 @@
-Proyecto Académico Mundo Verde
-Integrantes: Luis Fernando Ramos(Frontend) y Hugo Enrique Moyano (Backend)
-
-Link del video: https://www.youtube.com/watch?v=Hj9UtO5GZeg
